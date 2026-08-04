@@ -3,6 +3,7 @@
 # 🧭 Fadil Faisal — Personal Portfolio
 
 
+
 A personal portfolio designed like an engineering drawing — a self-assembling schema diagram, a title-block hero, and a commit-log timeline in place of a generic "about me" paragraph.
 
 [![Next.js](https://img.shields.io/badge/Next.js-14-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
